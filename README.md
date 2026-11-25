@@ -37,7 +37,7 @@ If you find the work useful, please cite:
 @inproceedings{guan2026c3h,
   title     = {{C3H}: Compression-to-Consensus Criteria Hijacking in Multimodal {LLM} Recommender Systems},
   author    = {Guan, Guowei and Hao, Yurong and Zhang, Jiaming and Zhang, Fuyao and Lim, Wei Yang Bryan},
-  booktitle = {Advances in Neural Information Processing Systems},
+  booktitle = {Neural Information Processing Systems ({NeurIPS}), 2026},
   year      = {2026},
   url       = {https://openreview.net/forum?id=QEtoKLRzjN}
 }
